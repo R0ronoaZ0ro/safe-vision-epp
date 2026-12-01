@@ -1,0 +1,10 @@
+customtkinter
+ultralytics
+opencv-python
+numpy
+pillow
+torch
+torchvision
+onnxruntime
+onnx
+pyyaml

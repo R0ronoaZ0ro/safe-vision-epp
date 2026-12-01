@@ -1,0 +1,3 @@
+{names: [Hardhat, Mask, NO-Hardhat, NO-Mask, NO-Safety Vest, Person, Safety Cone,
+    Safety Vest, machinery, vehicle], nc: 10, test: css-data_split80\test, train: css-data_split80\train,
+  val: css-data_split80\valid}
